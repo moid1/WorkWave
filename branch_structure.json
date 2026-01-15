@@ -1,0 +1,21 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feature/mobile",
+    "main",
+    "master",
+    "origin"
+  ],
+  "parent": {
+    "feature/mobile": "main",
+    "main": null,
+    "master": "main",
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feature/mobile",
+    "master",
+    "origin"
+  ]
+}
